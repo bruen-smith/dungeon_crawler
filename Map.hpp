@@ -22,8 +22,10 @@ public:
     void render() const;
 protected:
     Tile *tiles;
+    friend class BspListener;
 
-    void set_wall(int x, int y);
+    void dig(int x1, int y1, int x2, int y2);
+    void create_room(bool first, int x1, int y1, int x2, int y2);
 };
 
 #endif //MAP_HPP
