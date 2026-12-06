@@ -9,7 +9,7 @@
 
 struct Tile {
     bool can_walk; // tell us if we can walk through tiles
-    Tile() : can_walk(true) {}
+    Tile() : can_walk(false) {}
 };
 
 class Map {

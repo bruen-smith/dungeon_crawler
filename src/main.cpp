@@ -1,15 +1,13 @@
 /* Project Name: Generic Dungeon Crawler
  * Programmer Name: Bruen Smith
  * Date: 11/30/2026 MM/DD/YYYY
- * Version: 1.3.2
+ * Version: 1.4.1
  * IDE: CLion 2024.1.4
  * Description: A text based dungeon crawler.
  */
 
 #include "libtcod.hpp"
-#include "Actor.hpp"
-#include "Map.hpp"
-#include "Engine.hpp"
+#include "core/Engine.hpp"
 
 Engine engine;
 

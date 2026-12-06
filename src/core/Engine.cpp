@@ -3,18 +3,16 @@
 //
 
 #include "libtcod.hpp"
-#include "Actor.hpp"
-#include "Map.hpp"
-#include "Engine.hpp"
+#include "../../include/core/Actor.hpp"
+#include "../../include/core/Map.hpp"
+#include "../../include/core/Engine.hpp"
 
 // Constructor
 Engine::Engine() {
     // Makes the Console and dynamically allocates the actors
-    // so far one for the player and one for future use such as an npc
     TCODConsole::initRoot(80,50,"Text-Based Crawler", false);
     player = new Actor(40,25,'@', TCODColor::white);
     actors.push(player);
-    //actors.push(new Actor(60,13,'@',TCODColor::yellow));
     map = new Map(80,45);
 }
 

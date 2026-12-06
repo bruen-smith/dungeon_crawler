@@ -3,7 +3,7 @@
 //
 
 #include "libtcod.hpp"
-#include "Actor.hpp" // uses libtcod so must come after
+#include "../../include/core/Actor.hpp"
 
 Actor::Actor(int x, int y, int ch, const TCODColor &col) :
     x(x),y(y),ch(ch),col(col) {
